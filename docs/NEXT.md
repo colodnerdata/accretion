@@ -7,10 +7,10 @@ a diary. Link to an issue when it owns the detail.
   `docs/DEVELOPMENT.md` ("From intent to merge"). The founding set is in
   `intent/`: `spec.md` (the design, accepted) and `intent.md` (back-filled
   from the spec, `status: draft`). New work gets `intent/YYYY-MM-name/`.
-- **Open work:** PR #28 (early-disk photoevaporation fix, the next action
-  below). Issues #31 to #35 hold the Nov 25 review findings: #31 and #32 are
-  bugs, to fix test first; #33 and #34 wait on owner rulings; #35 widens the
-  parity test.
+- **Open work:** PR #28 implements the early-disk photoevaporation fix
+  and awaits review. Issues #31 to #35 hold the Nov 25 review findings:
+  #31 and #32 are bugs, to fix test first; #33 and #34 wait on owner rulings;
+  #35 widens the parity test.
 - **Working state:** PR #18 (visible gas), PR #19 (recorded lifetime,
   capped-turbulence refusal, build check inside `poe check`, save validation
   with a backup key, prestige idempotence) and PR #20 (readable accrete disk:
@@ -38,13 +38,9 @@ a diary. Link to an issue when it owns the detail.
       migration story and the one-implementation proposal (protected decision — not for implementation without
       sign-off). The review itself is
       `docs/accretion-repository-review.md`.
-- **Next action:** stop the disk being cleared before ignition
-  (`ionizing_rate` is flat below 5 M☉, so disk loss runs from the first
-  seed). Owner ruling 2026-11-13: fix it before step 4. It is an engine
-  change in both engines, with `FIDELITY.md`, parity and the audit report
-  regenerated, and needs a short concept note first. Then step 4 stage (a),
-  following `docs/planning/disk-breakup-and-companions.md`, whose six owner
-  rulings are recorded (DECISIONS 2026-11-13). Also open: the spot-check of
+- **Next action:** after PR #28 lands, start step 4 stage (a), following
+  `docs/planning/disk-breakup-and-companions.md`, whose six owner rulings are
+  recorded (DECISIONS 2026-11-13). Also open: the spot-check of
   the Layer 1 values in `physics.py` (last part of step 1; it covers the
   "outside the engine" rows in `docs/audit/copy-audit.md`), and step 3, the
   edge-on inset. Done so far in steps 1 and 2:
@@ -62,10 +58,10 @@ a diary. Link to an issue when it owns the detail.
   and the angular-momentum ledger. The 16-vs-32-ring decision needs a
   written migration story first (a 16-entry saved disk under CELLS = 32 NaNs
   the star).
-- **Engine facts measured for the prediction docs (2026-11-11, bot
+- **Engine facts measured for the prediction docs (2026-11-20, bot
   policy):** turbulence levels 0 to 4 take a first-run star from 26.16 to
-  21.54 M☉ (black hole to supernova); density has no direct effect on final
-  mass (26.162 M☉ at every density with turbulence held at 0). Details in
+  21.52 M☉ (black hole to supernova); density has no direct effect on final
+  mass (26.16 M☉ at every density with turbulence held at 0). Details in
   `docs/planning/prediction-system.md`, "Prerequisites before v1".
 - **Review leftovers (minor, accepted or deferred):** brown-dwarf runs
   ending inside the accrete branch still omit at most one solver chunk
