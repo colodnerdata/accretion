@@ -1,6 +1,18 @@
+---
+title: Accretion idle game design
+status: accepted
+intent: intent.md
+created: 2026-11-04
+---
+
 # Accretion Idle Game Design Spec
 
 Nov 4, 2026 · @Stephen Colodner
+
+This file is the design's source of truth. It began as the Claude Doc
+"Accretion Idle Game Design Spec", which is now an older copy; change the
+design here, through a PR. Its Decisions section is the record of decided
+choices; agents flag a change that contradicts one instead of making it.
 
 ## Concept
 
@@ -34,7 +46,7 @@ Thirty-four design choices are decided, and two proposals still need confirmatio
 - Any stellar death ends the run and triggers a prestige.
 - Supernovae pay heavy elements.
 - Novae in close binaries are mini-prestiges unlocked at Layer 3. They pay probability without ending the run.
-- Creating a black hole unlocks a region-search option to start near one. It adds no currency or permanent gravity bonus.
+- Creating a black hole unlocks a region-search option to start near one. It pays the ordinary run reward (probability, plus its physical heavy-element yield) and no bonus currency or permanent gravity bonus.
 - The probability budget is ln(N), where N is the lifetime count of regions surveyed.
 - Failed runs multiply N by a small percentage, rather than adding a flat amount.
 - Each nova adds to N, up to a limit set by the companion star's mass.
